@@ -3,6 +3,7 @@ name: User Story
 about: Create a user story for the project
 title: "
 ---
+
 **As a** [role]  
 **I need** [function]  
 **So that** [benefit]  
